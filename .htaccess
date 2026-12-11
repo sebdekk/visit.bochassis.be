@@ -18,7 +18,7 @@ RedirectMatch 404 /\.git
   # Accueil du sous-domaine (adresse absolue : sinon OVH ajoute « :443 » à la redirection)
   RewriteRule ^$ https://%{HTTP_HOST}/chassis-bois/ [L,R=301]
   # Barre oblique finale
-  RewriteRule ^(chassis-bois|portes-entree|portes-interieures|merci)$ https://%{HTTP_HOST}/$1/ [L,R=301]
+  RewriteRule ^(chassis-bois|chassis-bois-b|portes-entree|portes-interieures|merci)$ https://%{HTTP_HOST}/$1/ [L,R=301]
 </IfModule>
 
 <IfModule mod_mime.c>
